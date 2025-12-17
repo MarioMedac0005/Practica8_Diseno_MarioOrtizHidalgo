@@ -12,11 +12,11 @@ $(document).ready(() => {
     const imagen = imagenes[Math.floor(Math.random() * imagenes.length)];
 
     const $newDiv = $(`
-      <div class="flex flex-col justify-center items-center shadow p-3 rounded-lg w-[250px] h-[200px]" style="background-color:${color}">
-        <img src="${imagen}" class="size-30 object-cover rounded mb-2">
-        <div class="space-x-2">
-          <button class="bg-yellow-500 hover:bg-yellow-600 text-white px-3 py-1 rounded-lg cursor-pointer hover:-translate-y-1 transition duration-300">Cambiar</button>
-          <button class="bg-red-600 hover:bg-red-700 text-white px-3 py-1 rounded-lg cursor-pointer hover:-translate-y-1 transition duration-300">Borrar</button>
+      <div class="flex flex-col justify-center items-center bg-white/90 backdrop-blur-sm shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:shadow-indigo-500/20 rounded-2xl w-[280px] h-[260px] border border-white/50 hover:scale-[1.02] transition-all duration-300" style="background-color:${color}">
+        <img src="${imagen}" class="w-36 h-36 object-cover rounded-2xl shadow-md mb-5">
+        <div class="flex gap-3">
+          <button class="bg-amber-500 hover:bg-amber-400 text-white px-5 py-2 rounded-lg text-sm font-bold shadow-md shadow-amber-500/20 hover:shadow-amber-500/40 transition-all duration-200 cursor-pointer">Cambiar</button>
+          <button class="bg-rose-500 hover:bg-rose-400 text-white px-5 py-2 rounded-lg text-sm font-bold shadow-md shadow-rose-500/20 hover:shadow-rose-500/40 transition-all duration-200 cursor-pointer">Borrar</button>
         </div>
       </div>
     `);

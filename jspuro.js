@@ -17,24 +17,24 @@ btnColor.addEventListener("click", () => {
 btnAdd.addEventListener("click", () => {
   const newDiv = document.createElement("div");
   newDiv.className =
-    "flex flex-col justify-center items-center shadow p-3 rounded-lg w-[250px] h-[200px]";
+    "flex flex-col justify-center items-center bg-white/90 backdrop-blur-sm shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:shadow-indigo-500/20 rounded-2xl w-[280px] h-[260px] border border-white/50 hover:scale-[1.02] transition-all duration-300";
   newDiv.style.backgroundColor = colorPicker.value;
 
   const img = document.createElement("img");
   img.src = obtenerImagen();
-  img.className = "size-30 object-cover rounded";
+  img.className = "w-36 h-36 object-cover rounded-2xl shadow-md mb-5";
 
   const btnContainer = document.createElement("div");
-  btnContainer.className = "space-x-2";
+  btnContainer.className = "flex gap-3";
 
   const changeBtn = document.createElement("button");
   changeBtn.className =
-    "bg-yellow-500 hover:bg-yellow-600 text-white px-3 py-1 rounded-lg cursor-pointer hover:-translate-y-1 transition duration-300";
+    "bg-amber-500 hover:bg-amber-400 text-white px-5 py-2 rounded-lg text-sm font-bold shadow-md shadow-amber-500/20 hover:shadow-amber-500/40 transition-all duration-200 cursor-pointer";
   changeBtn.textContent = "Cambiar";
 
   const deleteBtn = document.createElement("button");
   deleteBtn.className =
-    "bg-red-600 hover:bg-red-700 text-white px-3 py-1 rounded-lg cursor-pointer hover:-translate-y-1 transition duration-300";
+    "bg-rose-500 hover:bg-rose-400 text-white px-5 py-2 rounded-lg text-sm font-bold shadow-md shadow-rose-500/20 hover:shadow-rose-500/40 transition-all duration-200 cursor-pointer";
   deleteBtn.textContent = "Borrar";
 
   changeBtn.addEventListener("click", () => (img.src = obtenerImagen()));
